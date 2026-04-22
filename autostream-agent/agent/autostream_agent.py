@@ -63,13 +63,13 @@ class AgentState(TypedDict):
 def _llm_respond(state: AgentState, extra_system: str = "") -> str:
     llm = _get_llm()
 
-    # 🔥 get latest user query
+    # get latest user query
     last_user = next(
         (m.content for m in reversed(state["messages"]) if isinstance(m, HumanMessage)),
         ""
     )
 
-    # 🔥 REAL RAG (query-based)
+    # REAL RAG (query-based)
     context = get_rag_context(last_user)
 
     # dynamic system prompt
@@ -189,7 +189,7 @@ def collect_lead(state: AgentState) -> AgentState:
             if len(last_human) >= 2:
                 name = last_human.title()
                 step = "email"
-                reply = f"Nice to meet you, {name}! 😊 What's your email address?"
+                reply = f"Nice to meet you, {name}! What's your email address?"
             else:
                 reply = "Could you please share your full name so I can get you set up?"
         else:
@@ -221,7 +221,7 @@ def collect_lead(state: AgentState) -> AgentState:
             # Accept any platform-like answer
             platform = last_human.strip()
             step = "done"
-            reply = f"Got it — {platform}! Let me lock in your details now... 🚀"
+            reply = f"Got it — {platform}! Let me lock in your details now... "
         else:
             step = "platform"
             platforms_str = ", ".join(SUPPORTED_PLATFORMS)
@@ -252,10 +252,10 @@ def capture_lead(state: AgentState) -> AgentState:
         platform=state["lead_platform"],
     )
     reply = (
-        f"🎉 You're all set, {state['lead_name']}! "
+        f" You're all set, {state['lead_name']}! "
         f"Your AutoStream Pro trial has been activated (Lead ID: {result['lead_id']}). "
         f"Check your inbox at {state['lead_email']} for your login link. "
-        f"Happy creating on {state['lead_platform']}! 🎬"
+        f"Happy creating on {state['lead_platform']}! "
     )
     return {
         **state,
