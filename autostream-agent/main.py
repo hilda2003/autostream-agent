@@ -32,7 +32,7 @@ def _print_banner():
     print(f"""
 {CYAN}{BOLD}
 ╔══════════════════════════════════════════════════════╗
-║   🎬  AutoStream  –  AI Sales Assistant  (Aria)      ║
+║     AutoStream  –  Sales Assistant       ║
 ║   Powered by LangGraph + Gemini 1.5 Flash            ║
 ╚══════════════════════════════════════════════════════╝
 {RESET}
@@ -61,14 +61,14 @@ def main():
         try:
             user_input = input(f"{CYAN}You: {RESET}").strip()
         except (KeyboardInterrupt, EOFError):
-            print("\nGoodbye! 👋")
+            print("\nGoodbye! ")
             break
 
         if not user_input:
             continue
 
         if user_input.lower() in ("exit", "quit", "bye", "goodbye"):
-            print("\nAria: Thanks for stopping by! Feel free to return anytime. 👋\n")
+            print("\nAria: Thanks for stopping by! Feel free to return anytime. \n")
             break
 
         _print_user(user_input)
