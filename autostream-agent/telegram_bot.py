@@ -54,12 +54,12 @@ async def cmd_start(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     user_sessions[user_id] = initial_state()          # fresh session
 
     welcome = (
-        "🎬 *Welcome to AutoStream!*\n\n"
+        "*Welcome to AutoStream!*\n\n"
         "Hi! I'm *Aria*, your AI sales assistant. I can help you with:\n"
         "• Pricing plans & features\n"
         "• Platform compatibility\n"
         "• Getting started with a free trial\n\n"
-        "What would you like to know? 👇"
+        "What would you like to know? "
     )
     await update.message.reply_text(welcome, parse_mode="Markdown")
 
@@ -69,7 +69,7 @@ async def cmd_reset(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     user_id = update.effective_user.id
     user_sessions[user_id] = initial_state()
     await update.message.reply_text(
-        "🔄 Conversation reset! Start fresh — what can I help you with?",
+        " Conversation reset! Start fresh — what can I help you with?",
         parse_mode="Markdown",
     )
 
@@ -77,7 +77,7 @@ async def cmd_reset(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 # ── /help command ─────────────────────────────────────────────────────────────
 async def cmd_help(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     help_text = (
-        "🤖 *Aria – AutoStream AI Assistant*\n\n"
+        " * AutoStream AI Assistant*\n\n"
         "*Commands:*\n"
         "/start  – Start a new conversation\n"
         "/reset  – Clear conversation history\n"
@@ -95,19 +95,19 @@ async def cmd_help(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
 # ── /plans quick shortcut ──────────────────────────────────────────────────────
 async def cmd_plans(update: Update, context: ContextTypes.DEFAULT_TYPE) -> None:
     plans = (
-        "📦 *AutoStream Plans*\n\n"
-        "🔹 *Basic — $29/month*\n"
+        " *AutoStream Plans*\n\n"
+        " *Basic — $29/month*\n"
         "  • 10 videos/month\n"
         "  • 720p resolution\n"
         "  • Email support\n\n"
-        "🔸 *Pro — $79/month*\n"
+        " *Pro — $79/month*\n"
         "  • Unlimited videos\n"
         "  • 4K resolution\n"
         "  • AI-powered captions\n"
         "  • 24/7 dedicated support\n"
         "  • Analytics dashboard\n\n"
-        "✨ *7-day free Pro trial* — no credit card needed!\n\n"
-        "Type _I want to sign up_ to get started 🚀"
+        " *7-day free Pro trial* — no credit card needed!\n\n"
+        "Type _I want to sign up_ to get started "
     )
     await update.message.reply_text(plans, parse_mode="Markdown")
 
@@ -126,7 +126,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     # skip if lead already captured — politely close
     if state.get("lead_captured"):
         await update.message.reply_text(
-            "🎉 You're all set! Your AutoStream Pro trial is already activated.\n"
+            "You're all set! Your AutoStream Pro trial is already activated.\n"
             "Check your inbox for the login link.\n\n"
             "Type /reset to start a new conversation.",
             parse_mode="Markdown",
@@ -148,7 +148,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     except Exception as exc:
         logger.error("Graph error for user %s: %s", user_id, exc)
         await update.message.reply_text(
-            "⚠️ Something went wrong on my end. Please try again in a moment.",
+            "Something went wrong on my end. Please try again in a moment.",
         )
         return
 
@@ -165,7 +165,7 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE) -> 
     # if lead was just captured, log it and send confirmation
     if state.get("lead_captured"):
         logger.info(
-            "✅ Lead captured — Name: %s | Email: %s | Platform: %s",
+            " Lead captured — Name: %s | Email: %s | Platform: %s",
             state.get("lead_name"),
             state.get("lead_email"),
             state.get("lead_platform"),
@@ -193,7 +193,7 @@ def main() -> None:
         )
 
     print("\n" + "=" * 52)
-    print("  🎬  AutoStream Telegram Bot  |  Aria AI Agent")
+    print("    AutoStream Telegram Bot  |  Aria AI Agent")
     print("  Powered by LangGraph + Groq (llama-3.3-70b)")
     print("=" * 52)
     print("  Bot is running... Press Ctrl+C to stop.")
