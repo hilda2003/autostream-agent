@@ -1,4 +1,4 @@
-# 🎬 AutoStream – Social-to-Lead Agentic Workflow (Telegram Bot)
+#  AutoStream – Social-to-Lead Agentic Workflow (Telegram Bot)
 
 > **ServiceHive × Inflx** | Machine Learning Intern Assignment  
 > AI-powered Telegram bot that converts conversations into qualified leads.  
@@ -41,7 +41,7 @@ $env:TELEGRAM_BOT_TOKEN="123456789:ABCdef_your_token_here"
 python telegram_bot.py
 ```
 
-Now open Telegram, find your bot, and start chatting! 🎉
+Now open Telegram, find your bot, and start chatting! 
 
 ---
 
@@ -76,9 +76,9 @@ You:  alex@example.com
 Aria: Perfect! Which platform do you mainly post on?
 
 You:  YouTube
-Aria: 🎉 You're all set, Alex! Your Pro trial is now active...
+Aria:  You're all set, Alex! Your Pro trial is now active...
 
-[Console logs: 🎯 LEAD CAPTURED — Alex Johnson | alex@example.com | YouTube]
+[Console logs:  LEAD CAPTURED — Alex Johnson | alex@example.com | YouTube]
 ```
 
 ---
