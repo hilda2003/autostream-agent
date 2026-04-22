@@ -1,0 +1,74 @@
+{
+  "company": {
+    "name": "AutoStream",
+    "tagline": "Automated video editing tools for content creators",
+    "description": "AutoStream is a SaaS platform that provides AI-powered, automated video editing tools designed specifically for content creators. Whether you're a YouTuber, Instagram creator, or TikTok influencer, AutoStream helps you produce professional-quality videos in minutes."
+  },
+  "pricing_plans": [
+    {
+      "name": "Basic Plan",
+      "price_monthly": 29,
+      "price_currency": "USD",
+      "features": [
+        "10 videos per month",
+        "720p resolution output",
+        "Basic auto-cut editing",
+        "Standard templates library",
+        "Email support"
+      ],
+      "best_for": "Beginners and hobbyist creators"
+    },
+    {
+      "name": "Pro Plan",
+      "price_monthly": 79,
+      "price_currency": "USD",
+      "features": [
+        "Unlimited videos per month",
+        "4K resolution output",
+        "AI-powered auto captions",
+        "Advanced AI editing algorithms",
+        "Priority template library",
+        "24/7 dedicated support",
+        "Analytics dashboard",
+        "Multi-platform export (YouTube, Instagram, TikTok)"
+      ],
+      "best_for": "Professional creators and agencies"
+    }
+  ],
+  "policies": [
+    {
+      "policy": "Refund Policy",
+      "details": "No refunds are issued after 7 days from the date of purchase. Refund requests within the first 7 days will be processed within 5–7 business days."
+    },
+    {
+      "policy": "Support Policy",
+      "details": "24/7 live support is available exclusively on the Pro plan. Basic plan users receive email support with a response time of 1–2 business days."
+    },
+    {
+      "policy": "Cancellation Policy",
+      "details": "You can cancel your subscription at any time. Your plan remains active until the end of the current billing cycle."
+    },
+    {
+      "policy": "Free Trial",
+      "details": "AutoStream offers a 7-day free trial on the Pro plan for new users. No credit card required to start."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What platforms does AutoStream support?",
+      "answer": "AutoStream supports YouTube, Instagram, TikTok, Twitter/X, and Facebook for direct export and publishing."
+    },
+    {
+      "question": "Can I upgrade from Basic to Pro?",
+      "answer": "Yes, you can upgrade at any time. The price difference will be prorated for the remaining billing cycle."
+    },
+    {
+      "question": "Does AutoStream work with raw footage?",
+      "answer": "Yes, AutoStream accepts MP4, MOV, AVI, and MKV formats. The AI automatically processes and edits your raw footage."
+    },
+    {
+      "question": "Are AI captions available in multiple languages?",
+      "answer": "AI captions are available in 30+ languages on the Pro plan, including English, Spanish, French, Hindi, and more."
+    }
+  ]
+}
